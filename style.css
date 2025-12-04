@@ -65,3 +65,15 @@ li {
 .deleteBtn{
   background: red;
 }
+
+.stats{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    font-weight: bold;
+}
+.time {
+    font-size: 10px;
+    color: gray;
+    margin-left: 10px;
+}
